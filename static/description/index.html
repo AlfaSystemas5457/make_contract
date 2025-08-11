@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Odoo - Cuentas Analíticas y Stock</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <section class="container py-5">
+        <div class="text-center">
+            <h1 class="fw-bold text-primary">Plantillas de contrato</h1>
+            <p class="lead">Administra mejor tus contratos de empleados.</p>
+        </div>
+
+        <div class="row justify-content-center my-4">
+            <div class="col-md-8 text-center">
+                <h2 class="fw-semibold text-info">Compatible con Odoo Community, Enterprise 18.0</h2>
+            </div>
+        </div>
+
+        <div class="row justify-content-center my-5">
+            <div class="col-md-8">
+                <h2 class="fw-semibold text-dark">Configuración necesaria</h2>
+                <p>Para que funcione correctamente, es necesario agregar las plantillas de los contratos:</p>
+                <p>Debemos ir al módulo de empleados.</p>
+                <div class="text-center">
+                    <img src="./assets/Modulo empleados.png" alt="Módulo empleados" class="img-fluid rounded shadow">
+                </div>
+                <p class="mt-5">Luego seleccionamos al <strong>Empleado</strong>, buscamos el botón de
+                    <strong>Contrato</strong> y después <strong>Tipo de contrato</strong>.
+                </p>
+                <div class="text-center">
+                    <img src="./assets/Boton de contrato.png" alt="Botón de contrato" class="img-fluid rounded shadow">
+                </div>
+                <p class="mt-5">Después, abrimos <strong>Tipo de contrato</strong> con la flechita de la derecha.</p>
+                <div class="text-center">
+                    <img src="./assets/Tipo de contrato.png" alt="Tipo de contrato" class="img-fluid rounded shadow">
+                </div>
+                <p class="mt-5">Una vez dentro de <strong>Tipo de contrato</strong>, podemos ver y modificar el tipo de
+                    contrato que deseemos.
+                </p>
+                <p>El contrato se puede modificar desde el <strong>editor de código</strong>, y a la derecha podemos ver
+                    una <strong>vista previa</strong> del documento.</p>
+                <p>Solo ten en cuenta que la plantilla se crea con <strong>etiquetas HTML</strong>.</p>
+                <p>Para modificar o crear la plantilla se usan etiquetas como esta: <kbd><strong>&lt;t
+                            t-esc=&quot;employee.display_name&quot; /&gt;</strong></kbd> Para agregar datos, existen dos
+                    variables: <kbd><strong>contract</strong></kbd> y <kbd><strong>employee</strong></kbd>, que
+                    contienen toda la información del contrato y del empleado, respectivamente.
+                </p>
+                <div class="text-center">
+                    <img src="./assets/Editor de plantilla.png" alt="Editor de plantilla"
+                        class="img-fluid rounded shadow">
+                </div>
+            </div>
+        </div>
+
+        <div class="row justify-content-center my-5">
+            <div class="col-md-8">
+                <h2 class="fw-semibold text-dark">Imprimir contratos</h2>
+                <p>Para imprimir el contrato, solo necesitas ir al <strong>Empleado</strong> y hacer clic en el botón
+                    de <strong>Contrato</strong>, para poder ver el botón para imprimir el contrato.</p>
+                <div class="text-center">
+                    <img src="./assets/Imprimir contrato.png" alt="Imprimir contrato" class="img-fluid rounded shadow">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

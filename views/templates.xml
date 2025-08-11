@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<odoo>
+    <template id="employee_contract_template_pdf">
+        <t t-call="web.basic_layout">
+            <div class="page">
+                <t t-raw="rendered_contract_body" />
+            </div>
+        </t>
+    </template>
+</odoo>

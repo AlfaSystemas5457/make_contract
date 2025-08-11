@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<odoo>
+    <record id="add_body_contract_inherit_hr_contract" model="ir.ui.view">
+        <field name="name">hr.contract.type.view.form.inherit</field>
+        <field name="model">hr.contract.type</field>
+        <field name="inherit_id" ref="hr.hr_contract_type_view_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//group" position="inside">
+                <notebook>
+                    <page string="Editar contrato">
+                        <group>
+                            <group>
+                                <div class="overflow-auto" style="max-height: 45rem;">
+                                    <field name="contract_body" widget="code"
+                                        options="{'mode': 'xml'}" />
+                                </div>
+                            </group>
+                            <group>
+                                <div class="overflow-auto" style="max-height: 45rem;">
+                                    <field name="contract_body" widget="html" readonly="1"
+                                        nolabel="1" />
+                                </div>
+                            </group>
+                        </group>
+                    </page>
+                </notebook>
+            </xpath>
+        </field>
+    </record>
+</odoo>
